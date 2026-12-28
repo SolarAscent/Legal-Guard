@@ -362,3 +362,7 @@ Content-Type: application/json
 - DOCX 是合同生成的源格式，PDF 从 DOCX 转换而来，避免维护两套版式。
 - 当前只实现农副产品买卖合同生成，不包含登录、电子签约、合同管理、AI 法审报告等功能。
 - 生成文件和依赖目录已通过 `.gitignore` 排除，不应提交运行时产物。
+
+## 许可
+
+SolarAscent 在上游提交 `6ed9f4b` 之后拥有版权的原创改动采用 [MIT + NO CLAUDE (MITNC-1.0)](LICENSE)。上游代码、合同示范文本及其他第三方材料不在授权范围内。
